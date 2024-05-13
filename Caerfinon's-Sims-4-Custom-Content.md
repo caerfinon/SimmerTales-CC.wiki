@@ -7,7 +7,7 @@ Welcome to Caerfinon's Sims 4 CC site.
 [Jac related CAS and Build CC](https://github.com/caerfinon/SimmerTales-CC/releases)
 * Original Art © 2024 Caerfinon 
 
-[[Pauline King Art](https://github.com/caerfinon/Pauline-King-Art-Sims4-CC/releases)
+[Pauline King Art](https://github.com/caerfinon/Pauline-King-Art-Sims4-CC/releases)
 * Original Art © 2023 Pauline King used with permission
 
 All items made with made with **Sims 4 Studio **
